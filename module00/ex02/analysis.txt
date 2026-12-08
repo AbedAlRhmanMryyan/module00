@@ -1,0 +1,45 @@
+TENANCY AGREEMENT & HOUSING CODE ANALYSIS
+Property: 27 Towel Avenue, 3rd floor, left door, Light City, Ursa Minor Beta
+Agreement File No.: VG-27-004812
+
+========================================================================
+
+1. What is the notice period required by my tenancy agreement?
+
+Your tenancy agreement (Article 6.1) requires a notice period of three (3) months when you give notice to end the agreement. It also states that notice must be sent by recorded delivery with acknowledgement of receipt, by bailiff's notice, or delivered by hand against a signed receipt.
+
+------------------------------------------------------------------------
+
+2. Can I legally reduce the notice period? Explain why and mention the relevant article of the Housing Code.
+
+Yes. Under Article L-213 of the Housing Code of the Galactic Union, the notice period is reduced from three months to one (1) month in specific cases, including when the home is located in a high-demand rental area listed in the Appendix to Book II, Title I of the Housing Code.
+
+Your apartment is located in Light City (Ursa Minor Beta), which is explicitly included on the list of high-demand rental areas in the Appendix. To qualify for the one-month notice period, Article L-213 requires that you state this reason in your notice letter and attach proof of it when sending the letter (otherwise, the three-month notice period applies).
+
+------------------------------------------------------------------------
+
+3. If I send my notice today, when can I leave without paying additional rent?
+
+The attached documents do not state a current calendar date ("today") for your tenancy in year 7412. However, under the Housing Code:
+- Start of notice period (Article L-214): The notice period does not start on the day you send the letter; it starts on the day the landlord RECEIVES the notice letter (sent via one of the valid delivery methods).
+- End of notice period: It ends one (1) month after the landlord receives the notice (if you properly claim the reduced notice under Article L-213) or three (3) months after receipt (if the standard notice applies).
+- Rent obligation (Article L-215): You only owe rent and charges for the duration of the notice period, unless the home is occupied before the end of the notice period by a new tenant with the landlord's agreement.
+
+------------------------------------------------------------------------
+
+4. Can I move out within five weeks?
+
+Yes, you can physically move out within five weeks, provided you follow the formal notice rules—though whether you still owe rent after five weeks depends on which notice period applies and when the landlord receives your letter:
+- With the one-month reduced notice (Article L-213): Five weeks is longer than one month. Once the one-month period from the day the landlord receives your notice letter has passed, you no longer owe rent or charges for the time after that (unless a new tenant moves in even earlier with the landlord's agreement).
+- With the standard three-month notice (Article L-212): You may still vacate the apartment whenever you wish, but under Article L-215, you will remain responsible for paying rent and charges for the full three-month notice period starting from the day the landlord receives your letter (unless a new tenant occupies the home earlier with the landlord's agreement).
+
+------------------------------------------------------------------------
+
+5. Which clauses in my tenancy agreement are forbidden by the Housing Code? Explain each one and mention the relevant legal articles.
+
+Under Article L-220 of the Housing Code, forbidden clauses are "deemed unwritten," meaning they have no legal effect while the rest of the tenancy agreement continues to apply. The following four clauses in your lease are forbidden by Article L-220:
+
+- Article 4.1 (Method of payment): Requires you to pay the rent exclusively by direct debit from your bank account. This is forbidden by Article L-220(a), which states that any clause requiring the tenant to pay rent by direct debit is deemed unwritten.
+- Article 4.2 (Late payment): Provides for an automatic penalty equal to 10% of the rent per week of delay for any late payment. This is forbidden by Article L-220(b), which prohibits clauses providing for penalties or fines for late payment of rent or charges.
+- Article 7.3 (Insurance): Requires you to insure the home exclusively with Vogon Insurance. This is forbidden by Article L-220(d), which prohibits clauses requiring the tenant to take out insurance with an insurer chosen by the landlord.
+- Article 7.5 (Pets): Strictly forbids keeping any pet whatsoever in the home. This is forbidden by Article L-220(c), which prohibits clauses forbidding the tenant from keeping a pet, except for species classified as dangerous (in particular, the Ravenous Bugblatter Beast of Traal).

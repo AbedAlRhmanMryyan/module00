@@ -1,0 +1,141 @@
+MESSAGE 1
+------------------------------------------------------------------------------
+1- Tool used:gemini ai
+2- Original prompt:{write me an email for my boss}
+3- Result:
+
+----------------------------------------------------------------------------
+Dear Manager,
+
+I hope you are doing well.
+
+I wanted to reach out to discuss a few work-related matters and get your guidance on some upcoming tasks.
+
+Please let me know when you are available for a quick discussion.
+
+Thank you for your time and support.
+
+Best regards,
+[Your Name]
+----------------------------------------------------------------------------
+4- Improved prompt:
+I am a project manager at Lumio, a company that makes lamps and light fittings. My manager's name is Marek.
+
+Our company is moving its headquarters from Light City to the planet Magrathea in 5 weeks, and I have decided to move with the company.
+
+Write a professional and polite email to Marek asking for details about the relocation.
+
+Ask him about:
+- The exact moving date and time.
+- What employees need to prepare.
+- Whether the company will cover moving expenses.
+- What arrangements will be made for employees and their families.
+
+Keep the email clear, friendly, and professional.
+------------------------------------------------------------------------------
+5- Result:
+Dear Marek,
+
+I hope you are doing well.
+
+As Lumio is preparing to move its headquarters to Magrathea in five weeks, I would like to ask for some additional information about the relocation.
+
+Could you please clarify the following points?
+
+- What is the exact moving date and time?
+- What preparations are expected from employees?
+- Will the company cover any relocation expenses?
+- Will there be any support or arrangements for employees and their families?
+
+Having this information will help me organize my personal and professional responsibilities before the move.
+
+Thank you for your time and assistance.
+
+Best regards,
+Project Manager
+------------------------------------------------------------------------------
+What made the differcnce:
+the first is General and unclear email asking for a work discussion.
+The second email is more useful because I provided specific context, explained the situation, and included clear questions. This helped the AI generate a more relevant and detailed email.
+MESSAGE 2
+------------------------------------------------------------------------------
+1- Tool used:gemini ai
+2- Original prompt:{dinner idea in one or two line}
+3- Result:Garlic butter chicken thighs roasted on a single sheet pan with baby potatoes and asparagus, finished with a squeeze of lemon—minimal cleanup and ready in 30 minutes.
+------------------------------------------------------------------------------
+4- Improved prompt:
+I live with my partner and our two children, aged 9 and 6. We are preparing to move to another planet in 5 weeks, so we are busy packing boxes.
+
+Suggest one easy and affordable dinner for 4 people. The meal should be child-friendly, take no more than 30 minutes to prepare, and use simple ingredients.
+
+Give me the ingredients and preparation steps.
+
+
+------------------------------------------------------------------------------
+5- Result:
+One-Pot Cheesy Beef and Tomato Pasta
+
+This single-pot meal cooks the pasta directly in the sauce, keeping cleanup to one pan while you focus on packing.
+
+Ingredients
+1 lb (450 g) ground beef (or turkey)
+
+1 medium onion, finely diced
+
+2 cloves garlic, minced (or 1/2 tsp garlic powder)
+
+12 oz (340 g) rotini or penne pasta
+
+1 can (14.5 oz / 400 g) diced tomatoes
+
+1 can (8 oz / 225 g) tomato sauce
+
+2.5 cups beef or chicken broth (or water with a bouillon cube)
+
+1 tsp Italian seasoning (or dried oregano)
+
+1 cup shredded cheddar or mozzarella cheese
+
+Salt and black pepper to taste
+
+1 tbsp cooking oil
+
+Preparation Steps (25 Minutes)
+Brown the meat: Heat the oil in a large, deep skillet or pot over medium-high heat. Add the ground beef and diced onion, cooking for 5–6 minutes until the beef is browned and no longer pink. Drain any excess fat, then stir in the garlic and cook for 30 seconds.
+
+Simmer the pasta: Add the uncooked pasta, diced tomatoes (with their juice), tomato sauce, broth, Italian seasoning, salt, and pepper. Stir well to ensure the pasta is mostly submerged.
+
+Cook covered: Bring the liquid to a boil, then reduce the heat to medium-low. Cover with a lid and simmer for 12–14 minutes, stirring occasionally so the pasta does not stick to the bottom, until the noodles are tender and most of the liquid is absorbed.
+
+Add cheese and serve: Remove the pot from the heat, stir in half the shredded cheese until melted, and sprinkle the rest on top. Let it sit covered for 2 minutes until bubbly, then serve immediately.
+-----------------------------------------------------------------------------
+What made the difference: Adding family details, time limits, and budget requirements made the suggestion more useful.
+-----------------------------------------------------------------------------
+MESSAGE 3
+
+
+
+
+-------------------------------------------------------------------------------
+1- Tool used:gemini ai
+2- Original prompt:{explain pensions in one or two line}
+3- Result: A pension is a retirement fund that pays you regular income after you stop working, built up over time through contributions from you, your employer, or the government. Many plans invest those contributions so the pool grows before you start drawing benefits.
+4- Improved prompt: {
+I am a parent with two children aged 9 and 6. My 9-year-old child is asking why their grandmother does not work anymore.
+
+Explain what a pension is in simple words that a 9-year-old child can understand.
+
+Use an easy example and keep the explanation short and friendly.}
+5- Result:
+A pension is like a special piggy bank for grown-ups that helps pay for things when they get older and stop going to work.
+
+How it works:
+Imagine every time Grandma went to work and got paid, she put a few coins into a giant piggy bank, and her boss added a few extra coins too. Over many years of working, that piggy bank got really full!
+
+Now that Grandma is older, she doesn't have to go to a job anymore. Instead, her pension piggy bank sends her a little bit of money every month so she can buy groceries, pay for her house, and enjoy her free time with you.
+--------------------------------------------------------------------------------
+What made the difference:The first answer gave an adult, 
+textbook-style definition using financial jargon, 
+while the second translated the exact same idea into a warm,
+relatable story for a 9-year-old. By replacing terms like contributions with a special piggy bank and tying it directly to Grandma buying groceries, the explanation matched the child's world and attention span
+
